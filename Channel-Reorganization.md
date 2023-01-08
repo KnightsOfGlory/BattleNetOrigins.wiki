@@ -2,7 +2,7 @@
 _Immediate_
 1. Merge `#init6` and `#warnet` into `#warnet` (duplicative, doesn't warrant a channel)
 2. Rename `#bot-dev` to `#development` (for broader development projects)
-3. Create `#projects` (for art, games, ums maps, etc.)
+3. Create `#workshop` (for new non-dev projects: art, games, ums maps, etc.)
 4. Move `#Staff` and `#VIP` up to `uncategorized` below `#Backstage`
 5. Reorder categories to `uncategorized` -> `battle.net` -> `voice chat` -> `gaming` -> `other` -> `warcast` -> `clans`
 
