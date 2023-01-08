@@ -7,7 +7,7 @@ _Immediate_
 5. Reorder categories to `uncategorized` -> `battle.net` -> `voice chat` -> `gaming` -> `other` -> `warcast` -> `clans`
 
 # Phase 2
-_Sunday January 15_
+_Monday January 9_
 1. Merge all clan channels to `WarCast` equivalents
 2. Create `#controversy` and `#news` channel under `Other`
 3. Merge `#religion`, `#politics` into `#controversy`
@@ -16,7 +16,7 @@ _Sunday January 15_
 6. Reorder categories to `uncategorized` -> `battle.net` -> `voice chat` -> `gaming` -> `other` -> `warcast`
 
 # Phase 3
-_Sunday January 22_
+_Tuesday January 10_
 1. Create `#General` voice chat channel
 2. Move `#sex` and `#laks` to `Other`
 3. Rename `#cinema` to `#entertainment`
@@ -24,7 +24,7 @@ _Sunday January 22_
 5. Rename `#screenshots-memes` to `#memes`
 
 # Phase 4
-_Sunday January 29_
+_Wednesday January 11_
 1. Rename `#console-games` to `#console`
 2. Rename `#pc-gaming` to `#desktop`
 3. Create `#information` channel under `#Gaming`
